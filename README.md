@@ -4,8 +4,6 @@ Java and Spring Boot backend engineer in the Philippines (GMT+8).
 
 I build the backend systems banks and businesses run on: Spring Boot services, APIs, and the security layer that guards them. Eight years in, with KYC, digital onboarding, advisor-meeting, and mobile banking backends built for a global bank and a global fintech. Outside that, I build production systems from the database to the screen: a cooperative's lending platform, a payment-taking kiosk on real hardware, and a print shop's serverless ordering site.
 
-**Portfolio and case studies:** [lslaoang.github.io](https://lslaoang.github.io)
-
 #### Public work
 
 | Repository | What it is |
